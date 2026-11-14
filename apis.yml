@@ -1,7 +1,8 @@
 name: Amazon EventBridge Scheduler
-description: Amazon EventBridge Scheduler is a fully managed, serverless scheduler that enables you to
-  create, run, and manage tasks from one central, managed service. With EventBridge Scheduler, you can
-  create millions of schedules using cron and rate expressions.
+
+description: Amazon EventBridge Scheduler is a fully managed, serverless scheduler that enables you to create, run, and manage tasks from one
+  central, managed service. With EventBridge Scheduler, you can create millions of schedules using cron and rate expressions.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -14,6 +15,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -24,18 +26,24 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/eventbridge/scheduler/
+
 created: '2024-01-15'
+
 modified: '2026-09-16'
+
 specificationVersion: '0.23'
+
 tags:
 - Amazon Web Services
 - Cron
@@ -49,95 +57,54 @@ tags_raw:
 - Event-Driven
 - Scheduling
 - Serverless
-apis:
-- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-schedule-groups-api
-  name: Amazon EventBridge Scheduler Schedule Groups API
-  description: The Schedule Groups API from Amazon EventBridge Scheduler — 2 operation(s) for schedule
-    groups.
-  humanURL: https://aws.amazon.com/eventbridge/scheduler/
-  baseURL: https://scheduler.amazonaws.com
-  tags:
-  - Schedule Groups
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-eventbridge-scheduler-schedule-groups-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/eventbridge/scheduler/
-  - type: Pricing
-    url: https://aws.amazon.com/eventbridge/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/eventbridge/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-action-after-completion-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-assign-public-ip-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-aws-vpc-configuration-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
-- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-schedules-api
-  name: Amazon EventBridge Scheduler Schedules API
-  description: The Schedules API from Amazon EventBridge Scheduler — 2 operation(s) for schedules.
-  humanURL: https://aws.amazon.com/eventbridge/scheduler/
-  baseURL: https://scheduler.amazonaws.com
-  tags:
-  - Schedule
-  tags_raw:
-  - Schedules
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-eventbridge-scheduler-schedules-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/eventbridge/scheduler/
-  - type: Pricing
-    url: https://aws.amazon.com/eventbridge/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/eventbridge/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-action-after-completion-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-assign-public-ip-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-aws-vpc-configuration-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
-- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-tags-api
-  name: Amazon EventBridge Scheduler Tags API
-  description: The Tags API from Amazon EventBridge Scheduler — 2 operation(s) for tags.
-  humanURL: https://aws.amazon.com/eventbridge/scheduler/
-  baseURL: https://scheduler.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-eventbridge-scheduler-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/eventbridge/scheduler/
-  - type: Pricing
-    url: https://aws.amazon.com/eventbridge/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/eventbridge/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-action-after-completion-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-assign-public-ip-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-eventbridge-scheduler-aws-vpc-configuration-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: APIReference
+  url: https://docs.aws.amazon.com/cli/latest/reference/events/index.html
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
+- type: Spectral
+  url: rules/amazon-eventbridge-scheduler-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-eventbridge-scheduler-rules.yml
+- type: Spectral
+  url: rules/amazon-eventbridge-scheduler-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-eventbridge-scheduler-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-eventbridge-scheduler-data-model.yml
+- type: Idempotency
+  url: conventions/amazon-eventbridge-scheduler-conventions.yml
+- type: Conventions
+  url: conventions/amazon-eventbridge-scheduler-conventions.yml
+- type: ErrorCatalog
+  url: errors/amazon-eventbridge-scheduler-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-eventbridge-scheduler-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-eventbridge-scheduler-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-eventbridge-scheduler-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-eventbridge-scheduler-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-eventbridge-scheduler-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-eventbridge-scheduler-well-known.yml
+- type: Hosts
+  url: hosts/amazon-eventbridge-scheduler-hosts.yml
+- type: Vendors
+  url: vendors/amazon-eventbridge-scheduler-vendors.yml
+- type: SDKs
+  url: packages/amazon-eventbridge-scheduler-packages.yml
+- type: Packages
+  url: packages/amazon-eventbridge-scheduler-packages.yml
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
 - type: CapabilityMap
   url: capabilities/amazon-eventbridge-scheduler-capability-edges.yml
   name: Amazon EventBridge Scheduler Business Capability Map
@@ -258,8 +225,112 @@ common:
     description: Run ECS tasks on a scheduled basis
   - name: Amazon EventBridge
     description: Send events to EventBridge event buses on a schedule
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-eventbridge-scheduler-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-eventbridge-scheduler-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/amazon-eventbridge-scheduler-eligibility.yml
+
+apis:
+- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-schedule-groups-api
+  name: Amazon EventBridge Scheduler Schedule Groups API
+  description: The Schedule Groups API from Amazon EventBridge Scheduler — 2 operation(s) for schedule groups.
+  humanURL: https://aws.amazon.com/eventbridge/scheduler/
+  baseURL: https://scheduler.amazonaws.com
+  tags:
+  - Schedule Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eventbridge-scheduler-schedule-groups-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/eventbridge/scheduler/
+  - type: Pricing
+    url: https://aws.amazon.com/eventbridge/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/eventbridge/faqs/
+  - type: JSONLD
+    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-get-schedule-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-list-schedule-groups-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-tag-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-create-schedule-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-delete-schedule-group-output-schema.json
+- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-schedules-api
+  name: Amazon EventBridge Scheduler Schedules API
+  description: The Schedules API from Amazon EventBridge Scheduler — 2 operation(s) for schedules.
+  humanURL: https://aws.amazon.com/eventbridge/scheduler/
+  baseURL: https://scheduler.amazonaws.com
+  tags:
+  - Schedule
+  tags_raw:
+  - Schedules
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eventbridge-scheduler-schedules-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/eventbridge/scheduler/
+  - type: Pricing
+    url: https://aws.amazon.com/eventbridge/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/eventbridge/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-action-after-completion-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-assign-public-ip-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-aws-vpc-configuration-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
+- aid: amazon-eventbridge-scheduler:amazon-eventbridge-scheduler-tags-api
+  name: Amazon EventBridge Scheduler Tags API
+  description: The Tags API from Amazon EventBridge Scheduler — 2 operation(s) for tags.
+  humanURL: https://aws.amazon.com/eventbridge/scheduler/
+  baseURL: https://scheduler.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eventbridge-scheduler-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/scheduler/latest/UserGuide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/scheduler/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/eventbridge/scheduler/
+  - type: Pricing
+    url: https://aws.amazon.com/eventbridge/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/eventbridge/faqs/
+  - type: JSONLD
+    url: json-ld/amazon-eventbridge-scheduler-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-tag-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-list-tags-for-resource-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-tag-resource-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eventbridge-scheduler-untag-resource-output-schema.json
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6

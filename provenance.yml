@@ -32,6 +32,12 @@ artifacts:
   capabilities/amazon-eventbridge-scheduler-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/amazon-eventbridge-scheduler-schedule-groups-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-eventbridge-scheduler-schedule-groups-api
@@ -56,6 +62,24 @@ artifacts:
   collections/amazon-eventbridge-scheduler.postman_collection.json:
     method: derived
     evidence: openapi/amazon-eventbridge-scheduler
+  conformance/amazon-eventbridge-scheduler-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-eventbridge-scheduler-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-eventbridge-scheduler-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-eventbridge-scheduler-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-eventbridge-scheduler-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-eventbridge-scheduler-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-eventbridge-scheduler-action-after-completion-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -413,6 +437,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-eventbridge-scheduler-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -1127,7 +1154,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1196,19 +1223,33 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-eventbridge-scheduler-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-eventbridge-scheduler-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-eventbridge-scheduler-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-eventbridge-scheduler-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-eventbridge-scheduler-schedule-groups-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-eventbridge-scheduler-schedules-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-eventbridge-scheduler-tags-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-eventbridge-scheduler-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-eventbridge-scheduler-patterns.yml:
     method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    evidence: declared in the artifact
   plans/amazon-eventbridge-scheduler-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -1227,10 +1268,16 @@ artifacts:
   postman/amazon-eventbridge-scheduler.postman_collection.json:
     method: derived
     evidence: openapi/amazon-eventbridge-scheduler
+  privacy/amazon-eventbridge-scheduler-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-eventbridge-scheduler-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-eventbridge-scheduler-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-eventbridge-scheduler-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-eventbridge-scheduler-spectral-rules.yml:
@@ -1249,8 +1296,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/scheduler-2021-06-30.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/scheduler/service/2021-06-30/scheduler-2021-06-30.json
+      (sha256 7917c15f4586, fetched 2026-11-11T21:09:47+00:00)
+  terms/amazon-eventbridge-scheduler-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-eventbridge-scheduler-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-eventbridge-scheduler-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-eventbridge-scheduler-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-eventbridge-scheduler-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-eventbridge-scheduler-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-eventbridge-scheduler-well-known.yml:
     method: unknown
     evidence: no authorship recorded

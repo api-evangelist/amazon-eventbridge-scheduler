@@ -1,3 +1,4 @@
+aid: amazon-eventbridge-scheduler
 name: Amazon EventBridge Scheduler
 
 description: Amazon EventBridge Scheduler is a fully managed, serverless scheduler that enables you to create, run, and manage tasks from one
@@ -32,7 +33,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 
